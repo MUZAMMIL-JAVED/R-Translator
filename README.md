@@ -49,14 +49,13 @@ RTranslator uses <a href="https://ai.meta.com/research/no-language-left-behind/"
 Also, RTranslator works even in the background, with the phone on standby or when using other apps (only when you use Conversation or WalkieTalkie modes). However, some phones limit the power in the background so in that case it is better to avoid it and keep the app open with the screen on.
 <br />
 
-<a href="https://www.producthunt.com/posts/rtranslator-2?embed=true&utm_source=badge-featured&utm_medium=badge&utm_souce=badge-rtranslator&#0045;2" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=487672&theme=light" alt="RTranslator - Open&#0045;source&#0032;and&#0032;offline&#0032;simultaneous&#0032;translator&#0032;for&#0032;Android | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a>
+
 <br /><br />
 
 <h3>Download</h3>
 
 To install the app, download the latest version of the app apk file from https://github.com/niedev/RTranslator/releases/ and install it (ignore the other files, those will be downloaded automatically by the app on the first start).
 
-<a href='https://github.com/niedev/RTranslator/releases'><img alt='Get it on GitHub' src='https://github.com/niedev/RTranslator/blob/v2.00/images/get_it_on_github.png' style="width: 180px; height: 58px;" /></a>
 
 On the first launch, RTranslator will automatically download the models for translation and speech recognition (1.2GB) and once done you can start translating.
 
@@ -67,7 +66,7 @@ If you have a GitHub account and want to be notified when a new release comes ou
 
 <h3>What's new in version 2.1</h3>
 
-- **New GUI!** Designed by [Chiara Chindamo](https://www.linkedin.com/in/chiara-chindamo-946053234/).
+- **New GUI!** 
 
 - Added speak and copy buttons to the text translation mode.
 
@@ -77,7 +76,6 @@ If you have a GitHub account and want to be notified when a new release comes ou
 
 - Fixed some bugs.
 
-For the full list of changes see [here](https://github.com/niedev/RTranslator/releases/tag/2.1.0).
 <br /><br />
 
 <h3>Performance requirements</h3>
@@ -154,25 +152,7 @@ Here are the results of my optimizations:
 **N.B.** RTranslator Whisper model can also consume 0.5 GB of RAM but with an execution time of 2.1s (this mode is used for phones with less than 8 GB of RAM)
 <br /><br />
 
-<h3>Donations</h3>
 
-This is an open-source and completely ad-free app, I don't make any money from it.
-
-So, if you like the app and want to say thank you and support the project, you can make a donation by clicking on one of the the buttons below (any amount is well accepted).
-
-[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/niedev)
-
-<a href='https://www.paypal.com/donate/?business=3VBKS3WC6AFHN&no_recurring=0&currency_code=EUR'><img alt='Donate' src='https://raw.githubusercontent.com/niedev/RTranslator/v2.00/images/Paypal.png' style="width: 190px; height: 80px;" /></a>
-
-In case you will donate, or just live a star, thank you :heart:
-<br /><br />
-
-<h3>Contributions</h3>
-
-If you want to contribute to this project, first of all, thank you 🚀
-
-If you don't know where to start, go check the [to-do list](https://github.com/niedev/RTranslator/blob/v2.00/TODO_LIST.md), and in any case, before starting, read the [contribution guidelines](https://github.com/niedev/RTranslator/blob/v2.00/CONTRIBUTING.md).
-<br /><br />
 
 <h3>Bugs and problems</h3>
 I remind you that the app is still in beta. The bugs found are the following:
